@@ -32,7 +32,7 @@ window.HUMINT = {
 
   // Used until the GitHub release is read (and if it can't be). The page reads the real
   // version, file names and sizes from the latest release, so keep these as a fallback.
-  version: '3.9.1',
+  version: '3.10.0',
   appFile: 'Humint-{v}-portable.exe',
   extFile: 'humint-{v}-store.zip', // upload the store package: it leaves out README/CHANGELOG
   appSize: '93 MB',
